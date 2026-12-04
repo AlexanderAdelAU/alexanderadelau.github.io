@@ -6,3 +6,4 @@ https://alexanderadelau.github.io/TMS99105-Native-Toolchain/
 https://alexanderadelau.github.io/Small-C-Plus-for-TMS9900-99000/
 https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/
 https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/docs/replay/examples.html
+https://alexanderadelau.github.io/Petri-Net-Distributed-Service-Orchestration/
