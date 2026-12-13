@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TMS99105 / TMS9900 Single Board Computer projects – SMALLC99, BDOS, paged memory</title>
-<meta name="description" content="A homebrew TMS99105 (TMS9900 family) single board computer and its software: SMALLC99, a native Small-C compiler with overlays; a 1MB paged memory mapper; BDOS; a shell; and a relocating assembler and linker.">
+<title>Alexander Cameron – TMS99105 SBC projects and RPSO orchestration research</title>
+<meta name="description" content="Projects by Alexander Cameron: RPSO, a decentralised orchestration architecture that executes Petri-net-based process models across distributed hosts; and a homebrew TMS99105 single board computer with its native C compiler, paged memory and toolchain.">
 <link rel="canonical" href="https://alexanderadelau.github.io/">
 <style>
   body{font:17px/1.6 Georgia,"Times New Roman",serif;color:#1d1d1b;background:#fbfaf7;margin:0}
@@ -21,8 +21,28 @@
 </head>
 <body>
 <main>
-<h1>TMS99105 Single Board Computer projects</h1>
-<p class="lede">A homebrew single board computer built around the Texas Instruments TMS99105, the last of the TMS9900 family, along with the operating system, tools and compiler that run on it.</p>
+<h1>Projects by Alexander Cameron</h1>
+<p class="lede">Research on decentralised service orchestration, and a homebrew single board computer with the software that runs on it.</p>
+
+<h2 style="font-size:1.4rem;margin:2.5rem 0 .5rem">RPSO: distributed service orchestration</h2>
+
+<div class="card featured">
+  <h2><a href="https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/">RPSO: Rule-Propagated Service Orchestration</a></h2>
+  <p>Rule-Propagated Service Orchestration (RPSO) is a decentralised orchestration architecture in which coordination rules, derived from a Petri-net-based process model, are propagated to distributed hosts that execute the process with no central engine. Every run is recorded, measured and can be replayed. <a href="https://github.com/AlexanderAdelAU/Rule-Propagated-Service-Orchestration">Source on GitHub</a>.</p>
+</div>
+
+<div class="card">
+  <h2><a href="https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/docs/dining-philosophers/">The Dining Philosophers problem: from Petri-net modelling to distributed execution</a></h2>
+  <p>Five philosophers on five hosts, modelled in Workcraft and in RPSO, with a successful run and a deadlock that can both be replayed in the browser.</p>
+</div>
+
+<div class="card">
+  <h2><a href="https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/docs/replay/examples.html">Recorded runs to replay</a></h2>
+  <p>Recorded executions of RPSO's example workflows, from a single place to concurrent healthcare processes, replayed on their models.</p>
+</div>
+
+<h2 style="font-size:1.4rem;margin:2.5rem 0 .5rem">TMS99105 single board computer</h2>
+<p>A homebrew single board computer built around the Texas Instruments TMS99105, the last of the TMS9900 family, along with the operating system, tools and compiler that run on it.</p>
 
 <div class="card featured">
   <h2><a href="https://alexanderadelau.github.io/SmallC99-TMS99105-Native-C-Compiler/">SMALLC99: a native C compiler for the TMS99105</a></h2>
@@ -52,18 +72,6 @@
 <div class="card">
   <h2><a href="https://alexanderadelau.github.io/Small-C-Plus-for-TMS9900-99000/">Small C Plus for the TMS9900/99000</a></h2>
   <p>A Small C Plus compiler for the TMS9900 with floating point, structures and unsigned types. <a href="https://github.com/AlexanderAdelAU/Small-C-Plus-for-TMS9900-99000">Source on GitHub</a>.</p>
-</div>
-
-<h2 style="font-size:1.4rem;margin:2.5rem 0 .5rem">Other projects</h2>
-
-<div class="card featured">
-  <h2><a href="https://alexanderadelau.github.io/Rule-Propagated-Service-Orchestration/">RPSO: Rule-Propagated Service Orchestration</a></h2>
-  <p>Petri-net process models that orchestrate ordinary callable services as a formally defined, distributed system, with no central engine: every run is recorded, measured and can be replayed. <a href="https://github.com/AlexanderAdelAU/Rule-Propagated-Service-Orchestration">Source on GitHub</a>.</p>
-</div>
-
-<div class="card">
-  <h2><a href="https://alexanderadelau.github.io/Petri-Net-Distributed-Service-Orchestration/">Petri Net Distributed Service Orchestration</a></h2>
-  <p>An architectural introduction to RPSO: executing Petri-net workflows across distributed hosts without a central orchestration engine. <a href="https://github.com/AlexanderAdelAU/Petri-Net-Distributed-Service-Orchestration">Source on GitHub</a>.</p>
 </div>
 
 <footer><a href="https://github.com/AlexanderAdelAU">github.com/AlexanderAdelAU</a></footer>
